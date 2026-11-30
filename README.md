@@ -196,6 +196,7 @@
 -   [Find My Moat](https://findmymoat.com/) - Investing Tools Directory
 -   [CalcFi](https://calcfi.app/) - 312+ free financial calculators (compound interest, FIRE number, retirement, investment returns, tax brackets). No signup, no ads.
 -   [FinancialData.Net](https://financialdata.net/) - Financial datasets (stock market data, financial statements, sustainability data, and more).
+-   [Economic Machine Dashboard](https://economicmachine.ca/) - Reads 105 economies on three clocks (short-term cycle, long-term debt cycle, big cycle) from official data, with a free page for every economy and a public record of its monthly readings, scored right or wrong. Full dashboard US$15/month after a 7-day free trial.
 
 ---
 
